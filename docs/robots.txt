@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kindoroho.github.io/kinodennyk/sitemap.xml
